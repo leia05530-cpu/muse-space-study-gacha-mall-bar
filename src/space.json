@@ -1,0 +1,8 @@
+{
+  "description": "学习换换装扭蛋、虚构网购商城、酒吧角色扮演。",
+  "entry": "client/dist/index.html",
+  "name": "学习扭蛋与虚拟商城酒吧",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "study-gacha-mall-bar"
+}

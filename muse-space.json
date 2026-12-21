@@ -1,0 +1,24 @@
+{
+  "spec": "1",
+  "name": "学习扭蛋与虚拟商城酒吧",
+  "version": "1.0.0",
+  "category": "游戏娱乐",
+  "tags": [
+    "学习打卡",
+    "扭蛋换装",
+    "虚拟商城"
+  ],
+  "summary": "学习打卡抽换装扭蛋，逛虚拟商城去酒吧聊天",
+  "requiredApps": [],
+  "cover": "screenshots/01.png",
+  "author": {
+    "name": "leia05530-cpu",
+    "inviteCode": "",
+    "links": {
+      "x": "",
+      "xiaohongshu": "",
+      "bilibili": "",
+      "douyin": ""
+    }
+  }
+}
